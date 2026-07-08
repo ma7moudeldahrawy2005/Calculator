@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+</head>
+<body>
+    <div class="wrapper">
+        <section class="screen">
+            
+        </section>
+
+        <section class="calc-buttons">
+            <div class="calc-button-row">
+                <button onclick="checkBTN('C')" class="calc-button double">
+                    C
+                </button>
+                <button onclick="checkBTN('DEL')" class="calc-button">
+                    &larr;
+                </button>
+                <button onclick="checkBTN('/')" class="calc-button">
+                    &divide;
+                </button>
+            </div>
+            <div class="calc-button-row">
+                <button onclick="checkBTN(7)" class="calc-button">
+                    7
+                </button>
+                <button onclick="checkBTN(8)" class="calc-button">
+                    8
+                </button>
+                <button onclick="checkBTN(9)" class="calc-button">
+                    9
+                </button>
+                <button onclick="checkBTN('*')" class="calc-button">
+                    &times;
+                </button>
+            </div>
+            <div class="calc-button-row">
+                <button onclick="checkBTN(4)" class="calc-button">
+                    4
+                </button>
+                <button onclick="checkBTN(5)" class="calc-button">
+                    5
+                </button>
+                <button onclick="checkBTN(6)" class="calc-button">
+                    6
+                </button>
+                <button onclick="checkBTN('-')" class="calc-button">
+                    &minus;
+                </button>
+            </div>
+            <div class="calc-button-row">
+                <button onclick="checkBTN(1)" class="calc-button">
+                    1
+                </button>
+                <button onclick="checkBTN(2)" class="calc-button">
+                    2
+                </button>
+                <button onclick="checkBTN(3)" class="calc-button">
+                    3
+                </button>
+                <button onclick="checkBTN('+')" class="calc-button">
+                    &plus;
+                </button>
+            </div>
+            <div class="calc-button-row">
+                <button onclick="checkBTN(0)" class="calc-button triple">
+                    0
+                </button>
+                <button onclick="checkBTN('=')" class="calc-button">
+                    &equals;
+                </button>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/mathjs/14.0.1/math.js" integrity="sha512-ldafwBWmh8q0wplbjDzai4As66n/6e0kxw51a+LRJ6+aZ27t0oGpz7HH5dUh+MwWLacrsF8cGT4zR0p2S3QHtA==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script src="main.js"></script>
+</body>
+</html>
